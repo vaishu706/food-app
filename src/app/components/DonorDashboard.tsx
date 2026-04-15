@@ -4,7 +4,7 @@ import { Button } from './ui/button'
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from './ui/card'
 import { Input } from './ui/input'
 import { Label } from './ui/label'
-import { donationService, type Donation } from '../lib/supabase'
+import { donationService, type Donation } from '../../lib/supabase'
 import { toast } from './ui/sonner'
 import { Badge } from './ui/badge'
 
