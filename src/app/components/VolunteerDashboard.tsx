@@ -3,7 +3,7 @@ import { Search, MapPin, Clock, HandHelping, Filter } from 'lucide-react'
 import { Button } from './ui/button'
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from './ui/card'
 import { Input } from './ui/input'
-import { donationService, type Donation } from '../lib/supabase'
+import { donationService, type Donation } from '../../lib/supabase'
 import { toast } from './ui/sonner'
 import { Badge } from './ui/badge'
 

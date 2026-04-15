@@ -1,0 +1,14 @@
+# FoodBridge Project Export Summary
+
+This project was exported from Figma using the Shadcn UI generator.
+
+## Components Integrated
+- 49+ UI Primitives in `src/app/components/ui/`
+- Donor, Volunteer, and NGO Dashboards
+- Supabase Authentication & Real-time Database
+
+## Technical Stack
+- React + Vite
+- Tailwind CSS v4
+- Radix UI
+- Supabase
